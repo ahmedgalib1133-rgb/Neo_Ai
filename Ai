@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAI Assistant</title>
+  <link rel="icon" type="image/png" href="NAI_logo_512x512.png">
+</head>
+<body>
+  <h1>Welcome to Neo AI</h1>
+  <p>Your smart AI assistant inside Telegram 🚀</p>
+  <img src="NAI_logo_512x512.png" alt="NAI Logo" width="200">
+</body>
+</html>
